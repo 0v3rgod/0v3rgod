@@ -21,7 +21,7 @@ Esses três são o caminho de produção. `spook-server-android` é o hub Androi
 | [medusa-bruteforce-lab](https://github.com/0v3rgod/medusa-bruteforce-lab) | Laboratório de força bruta com Kali + Medusa (FTP, DVWA, SMB) | Kali Linux, Metasploitable, Medusa |
 | [dio-agent-seguranca](https://github.com/0v3rgod/dio-agent-seguranca) | Especialização em análise de vulnerabilidades: skill, knowledge e laboratório de SQL Injection | Python, segurança |
 | [suricata-ssh-bruteforce](https://github.com/0v3rgod/suricata-ssh-bruteforce) | Regra Suricata para detectar força bruta SSH (lab VirtualBox Linux → Windows 11) | Suricata, rede |
-| [obsidian-backup-scripts](https://github.com/0v3rgod/obsidian-backup-scripts) | Backup automatizado do Obsidian (rsync + SSH + systemd timer) entre Arch e Android via Tailscale | Bash, rsync, systemd |
+| [obsidian-backup-scripts](https://github.com/0v3rgod/obsidian-backup-scripts) | Backup automatizado do vault Obsidian do Arch para o Umbrel (rsync + SSH + systemd timer) | Bash, rsync, systemd |
 
 ## Habilidades
 
