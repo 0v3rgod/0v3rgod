@@ -16,7 +16,7 @@ Esses três são o caminho de produção. `spook-server-android` é o hub Androi
 
 | Repo | Descrição | Stack |
 |------|-----------|-------|
-| [spook-audio](https://github.com/0v3rgod/spook-audio) | **SPECTER** — DAW/estação de áudio Linux sobre o motor do Ardour (PipeWire, JACK, ALSA, Carla) | C++, Meson, GTK4, PipeWire |
+| [specter](https://github.com/0v3rgod/specter) | **SPECTER** — DAW/estação de áudio Linux sobre o motor do Ardour (PipeWire, JACK, ALSA, Carla) | C++, Meson, GTK4, PipeWire |
 | [neo4j-metal-music-recommender](https://github.com/0v3rgod/neo4j-metal-music-recommender) | Recomendador musical em grafo: 84 bandas de metalcore/deathcore, subgênero como nó e recomendações por travessia de caminhos | Neo4j, Cypher, Docker, Python |
 | [medusa-bruteforce-lab](https://github.com/0v3rgod/medusa-bruteforce-lab) | Laboratório de força bruta com Kali + Medusa (FTP, DVWA, SMB) | Kali Linux, Metasploitable, Medusa |
 | [dio-agent-seguranca](https://github.com/0v3rgod/dio-agent-seguranca) | Especialização em análise de vulnerabilidades: skill, knowledge e laboratório de SQL Injection | Python, segurança |
