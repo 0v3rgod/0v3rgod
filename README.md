@@ -2,16 +2,26 @@
 
 Estudante de Ciência da Computação. Foco em infraestrutura Linux, segurança ofensiva/defensiva, automação e áudio profissional.
 
-## Projetos principais
+## Infra SPOOK (repositórios canônicos)
+
+| Componente | Repositório | Papel |
+|------------|-------------|-------|
+| App Android | [spook-android](https://github.com/0v3rgod/spook-android) | Cliente principal (PentestLink): chat, tasks, IA, reader, scans, finance, pad |
+| Relay | [spook-relay](https://github.com/0v3rgod/spook-relay) | Fonte da verdade em nuvem: chat/tasks/mídia/relatórios/livros/pad/finance + IA — Umbrel (primário) e Oracle (reserva) |
+| Servidor Arch | [spook-server](https://github.com/0v3rgod/spook-server) | Bridge IA, scans/comandos, overlay GTK4, relatórios DOCX, pareamento |
+
+Esses três são o caminho de produção. `spook-server-android` é o hub Android experimental (não instalado no aparelho atual); `spook-relay-old` e `spook-proxy` são legado/histórico.
+
+## Outros projetos
 
 | Repo | Descrição | Stack |
 |------|-----------|-------|
+| [spook-audio](https://github.com/0v3rgod/spook-audio) | **SPECTER** — DAW/estação de áudio Linux sobre o motor do Ardour (PipeWire, JACK, ALSA, Carla) | C++, Meson, GTK4, PipeWire |
 | [neo4j-metal-music-recommender](https://github.com/0v3rgod/neo4j-metal-music-recommender) | Recomendador musical em grafo: 84 bandas de metalcore/deathcore, subgênero como nó e recomendações por travessia de caminhos | Neo4j, Cypher, Docker, Python |
-| [spook-android](https://github.com/0v3rgod/spook-android) | App Android: chat, tasks, IA, reader, scans, finance, pad | Kotlin, Room, Socket.IO, rclone/Drive |
-| [spook-server](https://github.com/0v3rgod/spook-server) | Servidor Arch: bridge IA, overlay GTK4, scans, relatórios DOCX | Python, Flask, GTK4, ydotool |
-| [spook-relay](https://github.com/0v3rgod/spook-relay) | Relay em nuvem: chat/tasks/media/relatorios/livros/pad/finance + IA | Python, Flask, Socket.IO, rclone |
 | [medusa-bruteforce-lab](https://github.com/0v3rgod/medusa-bruteforce-lab) | Laboratório de força bruta com Kali + Medusa (FTP, DVWA, SMB) | Kali Linux, Metasploitable, Medusa |
-| [spook-audio](https://github.com/0v3rgod/spook-audio) | Unificação do stack de áudio Linux (PipeWire/JACK/ALSA/Ardour/Carla) | C++, Meson, GTK4, PipeWire |
+| [dio-agent-seguranca](https://github.com/0v3rgod/dio-agent-seguranca) | Especialização em análise de vulnerabilidades: skill, knowledge e laboratório de SQL Injection | Python, segurança |
+| [suricata-ssh-bruteforce](https://github.com/0v3rgod/suricata-ssh-bruteforce) | Regra Suricata para detectar força bruta SSH (lab VirtualBox Linux → Windows 11) | Suricata, rede |
+| [obsidian-backup-scripts](https://github.com/0v3rgod/obsidian-backup-scripts) | Backup automatizado do Obsidian (rsync + SSH + systemd timer) entre Arch e Android via Tailscale | Bash, rsync, systemd |
 
 ## Habilidades
 
