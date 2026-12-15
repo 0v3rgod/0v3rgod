@@ -10,7 +10,7 @@ Estudante de Ciência da Computação. Foco em infraestrutura Linux, segurança 
 | Relay | [spook-relay](https://github.com/0v3rgod/spook-relay) | Fonte da verdade em nuvem: chat/tasks/mídia/relatórios/livros/pad/finance + IA — Umbrel (primário) e Oracle (reserva) |
 | Servidor Arch | [spook-server](https://github.com/0v3rgod/spook-server) | Bridge IA, scans/comandos, overlay GTK4, relatórios DOCX, pareamento |
 
-Esses três são o caminho de produção. `spook-server-android` é o hub Android experimental (não instalado no aparelho atual); `spook-relay-old` e `spook-proxy` são legado/histórico.
+Esses três são o caminho de produção. `spook-server-android` é o hub Android experimental (não instalado no aparelho atual); `spook-relay-old` e `spook-proxy` são repositórios privados de legado/histórico.
 
 ## Outros projetos
 
